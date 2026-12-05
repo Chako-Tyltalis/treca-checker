@@ -78855,7 +78855,7 @@ r=A.b7("\u3053\u306e\u30ab\u30fc\u30c9\u306f1\u679a\u3057\u304b\u6301\u3063\u306
 return A.uP(A.c([A.fR(B.yh,s,s,new A.aeS(a),s,s),A.fR(B.TI,s,s,new A.aeT(a),s,s)],t.p),r,B.TT)},
 $S:49}
 A.aeR.prototype={
-$1(a){return"\u30fb"+a.gjL(0)},
+$1(a){return"\u30fb"+a.gjL(0)+"\uff08"+a.r+" \uff0f \u2605"+a.f+"\uff09"},
 $S:198}
 A.aeS.prototype={
 $0(){A.cP(this.a,!1).lg(!1)
