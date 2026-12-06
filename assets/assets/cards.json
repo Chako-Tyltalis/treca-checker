@@ -12461,5 +12461,419 @@
   "rarity": 3,
   "pack": "CUTIE STREET『ご褒美しよっ！』MVカードパック",
   "image": "1499.jpg"
+ },
+ {
+  "id": 1500,
+  "group": "FRUITS ZIPPER",
+  "member": "KAWAII LAB. BEST ALBUM FRUITS ZIPPER盤",
+  "members": [
+   "月足天音",
+   "鎮西寿々歌",
+   "櫻井優衣",
+   "仲川瑠夏",
+   "真中まな",
+   "松本かれん",
+   "早瀬ノエル"
+  ],
+  "rarity": 0,
+  "pack": "KAWAII LAB. BEST ALBUM限定カード",
+  "image": "1500.jpg"
+ },
+ {
+  "id": 1501,
+  "group": "CANDY TUNE",
+  "member": "KAWAII LAB. BEST ALBUM CANDY TUNE盤",
+  "members": [
+   "桐原美月",
+   "福山梨乃",
+   "南なつ",
+   "立花琴未",
+   "小川奈々子",
+   "村川緋杏",
+   "宮野静"
+  ],
+  "rarity": 0,
+  "pack": "KAWAII LAB. BEST ALBUM限定カード",
+  "image": "1501.jpg"
+ },
+ {
+  "id": 1502,
+  "group": "SWEET STEADY",
+  "member": "KAWAII LAB. BEST ALBUM SWEET STEADY盤",
+  "members": [
+   "奥田彩友",
+   "音井結衣",
+   "栗田なつか",
+   "塩川莉世",
+   "庄司なぎさ",
+   "白石まゆみ",
+   "山内咲奈"
+  ],
+  "rarity": 0,
+  "pack": "KAWAII LAB. BEST ALBUM限定カード",
+  "image": "1502.jpg"
+ },
+ {
+  "id": 1503,
+  "group": "CUTIE STREET",
+  "member": "KAWAII LAB. BEST ALBUM CUTIE STREET盤",
+  "members": [
+   "古澤里紗",
+   "佐野愛花",
+   "板倉可奈",
+   "増田彩乃",
+   "川本笑瑠",
+   "梅田みゆ",
+   "真鍋凪咲",
+   "桜庭遥花"
+  ],
+  "rarity": 0,
+  "pack": "KAWAII LAB. BEST ALBUM限定カード",
+  "image": "1503.jpg"
+ },
+ {
+  "id": 1504,
+  "group": "FRUITS ZIPPER",
+  "member": "ENERGY",
+  "members": [
+   "月足天音",
+   "鎮西寿々歌",
+   "櫻井優衣",
+   "仲川瑠夏",
+   "真中まな",
+   "松本かれん",
+   "早瀬ノエル"
+  ],
+  "rarity": 0,
+  "pack": "ENERGY記念カード",
+  "image": "1504.jpg"
+ },
+ {
+  "id": 1505,
+  "group": "CANDY TUNE",
+  "member": "HAPPY BOUNCE BIRTHDAY（初回）",
+  "members": [
+   "桐原美月",
+   "福山梨乃",
+   "南なつ",
+   "立花琴未",
+   "小川奈々子",
+   "村川緋杏",
+   "宮野静"
+  ],
+  "rarity": 0,
+  "pack": "HAPPY BOUNCE BIRTHDAY限定カード",
+  "image": "1505.jpg"
+ },
+ {
+  "id": 1506,
+  "group": "CANDY TUNE",
+  "member": "HAPPY BOUNCE BIRTHDAY（通常）",
+  "members": [
+   "桐原美月",
+   "福山梨乃",
+   "南なつ",
+   "立花琴未",
+   "小川奈々子",
+   "村川緋杏",
+   "宮野静"
+  ],
+  "rarity": 0,
+  "pack": "HAPPY BOUNCE BIRTHDAY限定カード",
+  "image": "1506.jpg"
+ },
+ {
+  "id": 1507,
+  "group": "CANDY TUNE",
+  "member": "HAPPY BOUNCE BIRTHDAY（CT）",
+  "members": [
+   "桐原美月",
+   "福山梨乃",
+   "南なつ",
+   "立花琴未",
+   "小川奈々子",
+   "村川緋杏",
+   "宮野静"
+  ],
+  "rarity": 0,
+  "pack": "HAPPY BOUNCE BIRTHDAY限定カード",
+  "image": "1507.jpg"
+ },
+ {
+  "id": 1508,
+  "group": "CUTIE STREET",
+  "member": "キュートなキューたい / ナイスだね（初回）",
+  "members": [
+   "古澤里紗",
+   "佐野愛花",
+   "板倉可奈",
+   "増田彩乃",
+   "川本笑瑠",
+   "梅田みゆ",
+   "真鍋凪咲",
+   "桜庭遥花"
+  ],
+  "rarity": 0,
+  "pack": "キュートなキューたい / ナイスだね限定カード",
+  "image": "1508.jpg"
+ },
+ {
+  "id": 1509,
+  "group": "CUTIE STREET",
+  "member": "キュートなキューたい / ナイスだね（通常）",
+  "members": [
+   "古澤里紗",
+   "佐野愛花",
+   "板倉可奈",
+   "増田彩乃",
+   "川本笑瑠",
+   "梅田みゆ",
+   "真鍋凪咲",
+   "桜庭遥花"
+  ],
+  "rarity": 0,
+  "pack": "キュートなキューたい / ナイスだね限定カード",
+  "image": "1509.jpg"
+ },
+ {
+  "id": 1510,
+  "group": "CUTIE STREET",
+  "member": "キュートなキューたい / ナイスだね（CUTIE）",
+  "members": [
+   "古澤里紗",
+   "川本笑瑠",
+   "梅田みゆ"
+  ],
+  "rarity": 0,
+  "pack": "キュートなキューたい / ナイスだね限定カード",
+  "image": "1510.jpg"
+ },
+ {
+  "id": 1511,
+  "group": "CUTIE STREET",
+  "member": "キュートなキューたい / ナイスだね（STREET）",
+  "members": [
+   "佐野愛花",
+   "板倉可奈",
+   "増田彩乃",
+   "真鍋凪咲",
+   "桜庭遥花"
+  ],
+  "rarity": 0,
+  "pack": "キュートなキューたい / ナイスだね限定カード",
+  "image": "1511.jpg"
+ },
+ {
+  "id": 1512,
+  "group": "FRUITS ZIPPER",
+  "member": "ぱわーオブらぶ / センセーション（初回）",
+  "members": [
+   "月足天音",
+   "鎮西寿々歌",
+   "櫻井優衣",
+   "仲川瑠夏",
+   "真中まな",
+   "松本かれん",
+   "早瀬ノエル"
+  ],
+  "rarity": 0,
+  "pack": "ぱわーオブらぶ / センセーション限定カード",
+  "image": "1512.jpg"
+ },
+ {
+  "id": 1513,
+  "group": "FRUITS ZIPPER",
+  "member": "ぱわーオブらぶ / センセーション（通常）",
+  "members": [
+   "月足天音",
+   "鎮西寿々歌",
+   "櫻井優衣",
+   "仲川瑠夏",
+   "真中まな",
+   "松本かれん",
+   "早瀬ノエル"
+  ],
+  "rarity": 0,
+  "pack": "ぱわーオブらぶ / センセーション限定カード",
+  "image": "1513.jpg"
+ },
+ {
+  "id": 1514,
+  "group": "FRUITS ZIPPER",
+  "member": "ぱわーオブらぶ / センセーション（FRUITS ZIPPER）",
+  "members": [
+   "月足天音",
+   "鎮西寿々歌",
+   "櫻井優衣",
+   "仲川瑠夏",
+   "真中まな",
+   "松本かれん",
+   "早瀬ノエル"
+  ],
+  "rarity": 0,
+  "pack": "ぱわーオブらぶ / センセーション限定カード",
+  "image": "1514.jpg"
+ },
+ {
+  "id": 1515,
+  "group": "MORE STAR",
+  "member": "サマーゴー！！ / WITH KAWAII論（初回）",
+  "members": [
+   "新井心菜",
+   "遠藤まりん",
+   "笹原なな花",
+   "鈴木花梨",
+   "高梨ゆな",
+   "中山こはく",
+   "萩田そら",
+   "森田あみ",
+   "山本るしあ"
+  ],
+  "rarity": 0,
+  "pack": "サマーゴー！！ / WITH KAWAII論限定カード",
+  "image": "1515.jpg"
+ },
+ {
+  "id": 1516,
+  "group": "MORE STAR",
+  "member": "サマーゴー！！ / WITH KAWAII論（通常）",
+  "members": [
+   "新井心菜",
+   "遠藤まりん",
+   "笹原なな花",
+   "鈴木花梨",
+   "高梨ゆな",
+   "中山こはく",
+   "萩田そら",
+   "森田あみ",
+   "山本るしあ"
+  ],
+  "rarity": 0,
+  "pack": "サマーゴー！！ / WITH KAWAII論限定カード",
+  "image": "1516.jpg"
+ },
+ {
+  "id": 1517,
+  "group": "MORE STAR",
+  "member": "サマーゴー！！ / WITH KAWAII論（MORE STAR）",
+  "members": [
+   "新井心菜",
+   "遠藤まりん",
+   "笹原なな花",
+   "鈴木花梨",
+   "高梨ゆな",
+   "中山こはく",
+   "萩田そら",
+   "森田あみ",
+   "山本るしあ"
+  ],
+  "rarity": 0,
+  "pack": "サマーゴー！！ / WITH KAWAII論限定カード",
+  "image": "1517.jpg"
+ },
+ {
+  "id": 1518,
+  "group": "CANDY TUNE",
+  "member": "総意♡So Free / スペシャル感謝祭（初回）",
+  "members": [
+   "桐原美月",
+   "福山梨乃",
+   "南なつ",
+   "立花琴未",
+   "小川奈々子",
+   "村川緋杏",
+   "宮野静"
+  ],
+  "rarity": 0,
+  "pack": "総意♡So Free / スペシャル感謝祭限定カード",
+  "image": "1518.jpg"
+ },
+ {
+  "id": 1519,
+  "group": "CANDY TUNE",
+  "member": "総意♡So Free / スペシャル感謝祭（通常）",
+  "members": [
+   "桐原美月",
+   "福山梨乃",
+   "南なつ",
+   "立花琴未",
+   "小川奈々子",
+   "村川緋杏",
+   "宮野静"
+  ],
+  "rarity": 0,
+  "pack": "総意♡So Free / スペシャル感謝祭限定カード",
+  "image": "1519.jpg"
+ },
+ {
+  "id": 1520,
+  "group": "CANDY TUNE",
+  "member": "総意♡So Free / スペシャル感謝祭（CANDY TUNE）",
+  "members": [
+   "桐原美月",
+   "福山梨乃",
+   "南なつ",
+   "立花琴未",
+   "小川奈々子",
+   "村川緋杏",
+   "宮野静"
+  ],
+  "rarity": 0,
+  "pack": "総意♡So Free / スペシャル感謝祭限定カード",
+  "image": "1520.jpg"
+ },
+ {
+  "id": 1521,
+  "group": "CUTIE STREET",
+  "member": "CUTIE LAND（初回限定盤A）",
+  "members": [
+   "古澤里紗",
+   "佐野愛花",
+   "板倉可奈",
+   "増田彩乃",
+   "川本笑瑠",
+   "梅田みゆ",
+   "真鍋凪咲",
+   "桜庭遥花"
+  ],
+  "rarity": 0,
+  "pack": "CUTIE LAND限定カード",
+  "image": "1521.jpg"
+ },
+ {
+  "id": 1522,
+  "group": "CUTIE STREET",
+  "member": "CUTIE LAND（通常）",
+  "members": [
+   "古澤里紗",
+   "佐野愛花",
+   "板倉可奈",
+   "増田彩乃",
+   "川本笑瑠",
+   "梅田みゆ",
+   "真鍋凪咲",
+   "桜庭遥花"
+  ],
+  "rarity": 0,
+  "pack": "CUTIE LAND限定カード",
+  "image": "1522.jpg"
+ },
+ {
+  "id": 1523,
+  "group": "CUTIE STREET",
+  "member": "CUTIE LAND（初回限定盤B）",
+  "members": [
+   "古澤里紗",
+   "佐野愛花",
+   "板倉可奈",
+   "増田彩乃",
+   "川本笑瑠",
+   "梅田みゆ",
+   "真鍋凪咲",
+   "桜庭遥花"
+  ],
+  "rarity": 0,
+  "pack": "CUTIE LAND限定カード",
+  "image": "1523.jpg"
  }
 ]
